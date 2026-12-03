@@ -4,7 +4,7 @@ product: experience cloud
 user-guide-title: Adobe Experience Cloud リリースノート
 breadcrumb-title: 主要なリリースノート
 user-guide-description: Adobe Experience Cloud および Experience Platform の新機能、修正点、重要な注意事項について説明します。
-user-guide-url: https://www.adobe.com
+user-guide-url: https://www.adobe.com/jp
 color: red
 source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
