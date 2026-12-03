@@ -6,9 +6,9 @@ breadcrumb-title: 主要なリリースノート
 user-guide-description: Adobe Experience Cloud および Experience Platform の新機能、修正点、重要な注意事項について説明します。
 user-guide-url: https://www.adobe.com/jp
 color: red
-source-git-commit: 06b54e22fdb841bcb4c6ecaf50336786e43839fd
+source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
-source-wordcount: '130'
+source-wordcount: '132'
 ht-degree: 91%
 ---
 
@@ -18,6 +18,7 @@ ht-degree: 91%
 + {hide-from-toc}[Adobe システム状態のリリースノート &#x200B;](system-status-release-notes.md)
 + 以前のリリースノート {#previous}
   + 2026 {#2026}
+    + [2026年11月](c-legacy-releases/2026/11082026.md)
     + [2026年10月](c-legacy-releases/2026/10152026.md)
     + [2026年9月](c-legacy-releases/2026/09112026.md)
     + [2026年8月](c-legacy-releases/2026/08142026.md)
