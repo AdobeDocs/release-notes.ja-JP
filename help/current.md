@@ -6,16 +6,16 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: a1ef486f50b814ad09b2c76165c29b67db1857b0
+source-git-commit: f97d5a0af76b585a9430cdd9c3edda684072258b
 workflow-type: tm+mt
-source-wordcount: '40209'
+source-wordcount: '40224'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央リリースノート - 2026年12月 {#top}
 
 このページでは、次の最新情報を確認できます。
 
-* [&#x200B; リリースノート &#x200B;](#application-release-notes) – すべての[!DNL CX Enterprise] アプリケーションのラウンドアップ （更新日：**2026年12月12日**）
+* [&#x200B; リリースノート &#x200B;](#application-release-notes) – すべての[!DNL CX Enterprise] アプリケーションのラウンドアップ （更新日：**2026年12月14日（PT）**）
 * アプリケーション別[最新のビデオとサポート記事](#articles)
 
 イベントを検索して登録するには、[Experience League Events](https://experienceleague.adobe.com/ja/events)にアクセスしてください。
@@ -30,12 +30,12 @@ ht-degree: 10%
 
 **重要：**&#x200B;このテーブルは、リリース情報の完全な情報源となることを意図していません。 一部のアプリケーションは毎週リリースされます。 リリースの詳細については、各アプリケーションのリリースノートのページを頻繁に確認してください。
 
-最終更新日：**2026年12月12日**
+最終更新日：**2026年12月14日**
 
 | リリース日 | アプリケーション | リリースノート URL | 最新情報 |
 | ------------- | ------------- | ------------- | ------------- |
 | 2026年12月10日（PT） | **[!DNL CX Enterprise Coworker]** | [[!DNL CX Enterprise Coworker] リリースノート](https://experienceleague.adobe.com/ja/docs/coworker/content/more-resources/release-notes){target="_blank"} | <ul><li>**[クレジットの管理](https://experienceleague.adobe.com/ja/docs/coworker/content/administration/manage-credits):**&#x200B;管理者は、契約済み、利用可能済み、利用済みのクレジットを表示し、組織と個人の利用状況を監視し、月次クレジット制限を設定できます（12月10日）</li><li>**グローバル対応：**&#x200B;は、サポートされている言語でCoworkerを使用し、ターゲット市場向けにテキストとリッチテキストをローカライズします（12月7日）</li><li>**[!DNL Coworker Chat]:**&#x200B;機能の機能強化と修正。[!DNL Experience Platform] リリースノートに記載されています</li></li></ul> |
-| 2026年12月11日（PT） | **[!DNL Adobe Target]** | [[!DNL Adobe Target] リリースノート](https://experienceleague.adobe.com/ja/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [実行可能な優先事項](https://experienceleague.adobe.com/ja/docs/target/using/activities/actionable-priorities)：アカウントの決定、ライブテストのアクション、トラフィックの多い場所、未使用のパーソナライゼーション機能、未使用のオーディエンスを一元化（12月11日）</li><li>**26.12.2:** AI インサイトのアクティビティステータスのバナーに、適格な手動A/B アクティビティのテスト、推奨事項、警告ステータスが表示される（12月11日）</li><li>**26.12.2:**&#x200B;は、テスト接続、失敗したアイテムの理由、アップロード履歴、[!DNL Coworker]のヘルプなど、Recommendations フィード アップロードの診断を改善しました（12月11日）</li><li>**26.12.1:** オーディエンスライブラリの各オーディエンスとオファーライブラリの各コードオファーについて[!DNL Coworker]に質問するメニュー</li><li>アクティビティ リストの&#x200B;**26.11.1:** [!DNL Coworker] エントリポイント：各アクティビティの「ライブテストを確認」ボタンと「[!DNL Coworker]に質問」メニュー</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-target) |
+| 2026年12月11日（PT） | **[!DNL Adobe Target]** | [[!DNL Adobe Target] リリースノート](https://experienceleague.adobe.com/ja/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [実行可能な優先事項](https://experienceleague.adobe.com/ja/docs/target/using/activities/actionable-priorities)：アカウントの決定、ライブテストのアクション、トラフィックの多い場所、未使用のパーソナライゼーション機能、未使用のオーディエンスを一元化（12月11日）</li><li>**26.12.2:** AI インサイトのアクティビティステータスのバナーに、適格な手動A/B アクティビティのテスト、推奨事項、警告ステータスが表示される（12月11日）</li><li>**26.12.2:**&#x200B;は、テスト接続、失敗したアイテムの理由、アップロード履歴、[!DNL Coworker]のヘルプなど、Recommendations フィード アップロードの診断を改善しました（12月11日）</li><li>**26.12.2:**&#x200B;自動セグメントレポートのサイドパネルに重なる固定セグメントの詳細（12月11日）</li><li>**26.12.1:** オーディエンスライブラリの各オーディエンスとオファーライブラリの各コードオファーについて[!DNL Coworker]に質問するメニュー</li><li>アクティビティ リストの&#x200B;**26.11.1:** [!DNL Coworker] エントリポイント：各アクティビティの「ライブテストを確認」ボタンと「[!DNL Coworker]に質問」メニュー</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-target) |
 | 2026年12月8日（PT） | **[!DNL Adobe Commerce]as a Cloud Service** | [Adobe Commerce as a Cloud Service リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes){target="_blank"} | <ul><li>**12月リリース #2:** PDF ファイルをカスタム電子メールに添付し、選択した注文商品をキャンセルし、webhookで未保存のカート商品を特定し、配送料を使用できないマークを付け、処理外の支払いをオンラインで返金し、管理者注文作成用の比較商品を取得し、クーポンの有効期限を設定し、注文編集チェーンの合計を表示します（12月8日にサンドボックス、実稼動）</li><li>**カスタムメールのコピー：** `POST /V1/custom-email/send`は、オプションの`ccEmails`および`bccEmails`配列（12月2日）を受け入れます</li><li>**在庫ソースの選定：** カート項目に関する選定されたソースを読み取り、設定するためのREST エンドポイント、およびソースと在庫の可用性エンドポイント （12月2日）</li><li>**買い物かごの価格と割引：** `reset_custom_price`はカスタム価格を削除します。`apply_discounts`は`false`に設定され、買い物かごの価格ルールから商品が除外されます（12月2日）</li><li>お客様の要望リストのエンドポイント、カスタム料金が`collect_taxes` Webhookに送信、管理画面の再設計された検索可能なイベントおよびWebhook リスト（12月2日）</li><li>商品レビュー（デフォルトで無効） GraphQLで読み取り可能で作成可能。クレジットメモのフィルタリング、注文、返品のカスタム属性（RMA）（11月18日）</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-commerce) |
 | 2026年12月7日（PT） | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion リリースアクティビティ](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>**インサイト ページ：** Webhook キューおよびデータ ストア ストレージ ウィジェット （12月7日の週）</li><li>**インサイト ページ：** コネクタによる操作とチーム ウィジェットによる操作（11月30日）</li><li>**レコードモジュールを見る：**&#x200B;更新されたレコードのみ、新規および更新されたレコードオプション、データ構造UI V3、Power BIのアプリケーション API接続（11月30日）</li><li>カスタマイズ可能なチームロール、[!DNL Workfront Fusion] コネクタの新しいWatch レコードモジュール、Adobe Firefly Creative実稼動MCP コネクタ（11月23日）</li><li>組織のMCP環境設定；[!DNL CX Enterprise Coworker]個のモジュールに「すべてのツールアクションを確認」オプションと「Workfront インスタンス」フィールドが表示される（11月23日）</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-workfront) |
 | 2026年12月4日（PT） | チーム **の**&#x200B;[!DNL CX Enterprise Coworker] | [Coworker グループ版リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/coworker/content/coworker-for-teams/release-notes){target="_blank"} | <ul><li>**サブドメイン設定：**&#x200B;より明確なサブドメインのステータスとガイダンス、レビュー可能なDNS レコード、検証済みサブドメインからの送信者の選択、並べ替え可能なサブドメインと送信者テーブル、ローカライズされたサブドメインの制限と重複セットアップエラー</li><li>**管理：**&#x200B;体験版の管理列のサイズ変更、一貫した電子メール編集と管理ラベル、カスタム手順のEnter キー送信、最初の抑制された連絡先の追加後のキーボードフォーカスの復元</li><li>**パネルのサイズ変更、メールセクションのスムーズなスクロール、応答の説明の明確な表示、イタリア語のテンプレート見出しの修正が行われても、電子メール編集：**&#x200B;件の提案にアクセスできます</li><li>**ブランド管理：** ロゴを置き換える際にロゴの使用ガイドラインを維持し、実行可能な置き換えとロゴのエラーを表示し、到達できないブランド web サイトに関するガイダンスを提供します</li><li>**チャットとスキル：**&#x200B;は、メッセージを追加せずに添付ファイルを送信します。スキル保存エラーは、ドラフトを失うことなく表示されたままです</li></ul> |
