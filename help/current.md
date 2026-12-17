@@ -3,19 +3,19 @@ title: 主要なリリースノート
 description: Experience Cloud アプリケーションのリリースノートへのリンクを検索します。 Experience Leagueで新しいチュートリアルビデオを見たり、サポート記事を読んだり、セルフヘルプリソースを見つけたりできます。
 doc-type: release notes
 last-update: December 2026
-last-substantial-update: 2026-12-16
+last-substantial-update: 2026-12-17
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8c7d3bfff3cf0f0996ddf41f7727fb75bc3b5526
+source-git-commit: e1600088a9e2e8b092207dc180c7aa4e0b827597
 workflow-type: tm+mt
-source-wordcount: '39939'
+source-wordcount: '39989'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央リリースノート - 2026年12月 {#top}
 
 このページでは、次の最新情報を確認できます。
 
-* [&#x200B; リリースノート &#x200B;](#application-release-notes) – すべての[!DNL CX Enterprise] アプリケーションのラウンドアップ （更新日：**2026年12月16日（PT）**）
+* [&#x200B; リリースノート &#x200B;](#application-release-notes) – すべての[!DNL CX Enterprise] アプリケーションのラウンドアップ （更新日：**2026年12月17日**）
 * アプリケーション別[最新のビデオとサポート記事](#articles)
 
 イベントを検索して登録するには、[Experience League Events](https://experienceleague.adobe.com/ja/events)にアクセスしてください。
@@ -30,10 +30,11 @@ ht-degree: 10%
 
 **重要：**&#x200B;このテーブルは、リリース情報の完全な情報源となることを意図していません。 一部のアプリケーションは毎週リリースされます。 リリースの詳細については、各アプリケーションのリリースノートのページを頻繁に確認してください。
 
-最終更新日：**2026年12月16日**
+最終更新日：**2026年12月17日**
 
 | リリース日 | アプリケーション | リリースノート URL | 最新情報 |
 | ------------- | ------------- | ------------- | ------------- |
+| 2026年12月15日（PT） | **[!DNL Adobe Analytics]** | [[!DNL Analytics] リリースノート](https://experienceleague.adobe.com/ja/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>2027年3月31日（PT）以降、**データフィードのDMA データ：**、`geo_dma`および`m_geo_dma`はデータフィード ファイルに残りますが、Nielsenのライセンス契約を持つ組織にのみ入力されます。それ以外の場合、空の文字列が含まれます（12月15日）</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-analytics) |
 | 2026年12月14日（PT） | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion リリースアクティビティ](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>値を抽出し、ドキュメント処理ステータスを確認するためのAcrobat Analyzer コネクタ</li><li>Veeva Vault用OAuth 2.0認証コード接続</li><li>GitHub Copilot Agent コネクタ</li><li>Scenario Designerの設定、個人用レイアウト、お気に入り、カンバスノート</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-workfront) |
 | 2026年12月11日（PT） | **[!DNL Adobe Target]** | [[!DNL Adobe Target] リリースノート](https://experienceleague.adobe.com/ja/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [実行可能な優先事項](https://experienceleague.adobe.com/ja/docs/target/using/activities/actionable-priorities)：アカウントの決定、ライブテストのアクション、トラフィックの多い場所、未使用のパーソナライゼーション機能、未使用のオーディエンスを一元化（12月11日）</li><li>**26.12.2:** AI インサイトのアクティビティステータスのバナーに、適格な手動A/B アクティビティのテスト、推奨事項、警告ステータスが表示される（12月11日）</li><li>**26.12.2:**&#x200B;は、テスト接続、失敗したアイテムの理由、アップロード履歴、[!DNL Coworker]のヘルプなど、Recommendations フィード アップロードの診断を改善しました（12月11日）</li><li>**26.12.2:**&#x200B;自動セグメントレポートのサイドパネルに重なる固定セグメントの詳細（12月11日）</li><li>**26.12.1:** オーディエンスライブラリの各オーディエンスとオファーライブラリの各コードオファーについて[!DNL Coworker]に質問するメニュー</li><li>アクティビティ リストの&#x200B;**26.11.1:** [!DNL Coworker] エントリポイント：各アクティビティの「ライブテストを確認」ボタンと「[!DNL Coworker]に質問」メニュー</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-target) |
 | 2026年12月10日（PT） | **[!DNL Adobe Experience Manager]as a Cloud Service** | [Adobe Experience Manager as a Cloud Service の最新のリリースノート](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>**2026.12.0:** AEM Content Advisor ブラウザー拡張機能は、サポートされているオーサリングアプリケーション間でアセットとDynamic Media レンディションを挿入するために一般に使用できるようになります</li><li>**2026.12.0:** [!DNL CX Enterprise Coworker]は、公開とレプリケーションの失敗を調査し、修正アクションを推奨できます</li><li>**Assets:** AIを活用したDigital Rights Managementは、一部の北米のお客様には限定提供されています。バックグラウンド削除は、ベータ版の共同作業スキルを通じて利用できます</li><li>**Forms:**&#x200B;自然言語のインタラクティブコミュニケーションのオーサリング。作成者はForms ManagerでXDP テンプレートとフラグメントを作成し、インタラクティブコミュニケーションエディターで編集できます</li><li>**Foundation:** Java 25のサポート、Adobeが管理する追加のCDN IP アドレス、APMのOpenTelemetry、およびCDN ログ転送と非推奨のJava APIの更新</li></ul>[&#x200B; チュートリアルとサポート記事](#tutorials-aem) |
@@ -879,7 +880,7 @@ Experience Leagueの最新のチュートリアルとサポート記事をご覧
 
 | 公開日 | アプリケーション | 名前 | タイプ | 説明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026年12月 | [!DNL Journey Optimizer] | [&#x200B; マーケター向けAdobe Journey Optimizer Loyaltyの基本を学ぶ](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | コース | レポートやロイヤルティインサイトを利用して、AIを活用してロイヤルティに関する課題を設定、解決し、コンテンツやジャーニーを構築して、課題のパフォーマンスを測定する方法を説明します。 |
+| 2026年12月 | [!DNL Journey Optimizer] | [&#x200B; マーケター向けAdobe Journey Optimizer Loyaltyの基本を学ぶ](https://experienceleague.adobe.com/ja/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | コース | レポートやロイヤルティインサイトを利用して、AIを活用してロイヤルティに関する課題を設定、解決し、コンテンツやジャーニーを構築して、課題のパフォーマンスを測定する方法を説明します。 |
 | 2026年11月 | [!DNL Journey Optimizer] | [&#x200B; コンテンツ生成用AI アシスタントの概要](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | ビデオ | コンテンツ生成用のAI アシスタントが、テキストと画像の両方に対応するコンテンツのバリエーションを先見的に提案することで、マーケターにどのように役立つかをご覧ください。 |
 | 2026年11月 | [!DNL Journey Optimizer] | [ジャーニー構築の概要](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | ビデオ | ジャーニーキャンバスでジャーニーを構築する基本的な方法を説明します。 現在のインターフェイス用に更新されました。 |
 | 2026年11月 | [!DNL Journey Optimizer] | [役割とユーザーインターフェイス &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | ビデオ | [!DNL Journey Optimizer]を操作する方法、4つの主要なユーザー役割を理解する方法、組織、サンドボックス、権限がワークスペースを形成する方法など、役割に関連するツールと設定を見つける方法について説明します。 |
